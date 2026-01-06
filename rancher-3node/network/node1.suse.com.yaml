@@ -2,10 +2,10 @@ routes:
   config:
   - destination: 0.0.0.0/0
     metric: 100
-    next-hop-address: 192.168.64.1
+    next-hop-address: 192.168.1.99
     next-hop-interface: eth0
     table-id: 254
-  - destination: 192.168.100.0/24
+  - destination: 192.168.1.0/24
     metric: 100
     next-hop-address:
     next-hop-interface: eth0
@@ -13,16 +13,16 @@ routes:
 dns-resolver:
   config:
     server:
-    - 192.168.64.1
+    - 192.168.1.99
     - 8.8.8.8
 interfaces:
 - name: eth0
   type: ethernet
   state: up
-  mac-address: 34:8A:B1:4B:16:E1
+  mac-address: D8:3A:DD:9D:50:93
   ipv4:
     address:
-    - ip: 192.168.64.11
+    - ip: 192.168.1.159
       prefix-length: 24
     dhcp: false
     enabled: true
