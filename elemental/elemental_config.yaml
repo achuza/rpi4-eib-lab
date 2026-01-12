@@ -1,0 +1,9 @@
+elemental:
+    registration:
+        url: https://<rancher-manager-url>/elemental/registration/64r6zwpjrjc922kd4p2qmckdkpsjr5kh58twj496hnjhtwcrbrgrtm
+        ca-cert: |
+            -----BEGIN CERTIFICATE-----
+            -----END CERTIFICATE-----
+        emulate-tpm: true
+        emulated-tpm-seed: -1
+        auth: tpm
