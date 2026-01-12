@@ -2,10 +2,10 @@ routes:
   config:
   - destination: 0.0.0.0/0
     metric: 100
-    next-hop-address: 192.168.1.99
+    next-hop-address: 192.168.1.99 # Replace with your default gateway
     next-hop-interface: eth0
     table-id: 254
-  - destination: 192.168.1.0/24
+  - destination: 192.168.1.0/24 # Replace to match your subnet mask
     metric: 100
     next-hop-address:
     next-hop-interface: eth0
@@ -13,7 +13,7 @@ routes:
 dns-resolver:
   config:
     server:
-    - 192.168.1.99
+    - 192.168.1.99 # Local DNS server if applicable
     - 8.8.8.8
 interfaces:
 - name: eth0
@@ -22,7 +22,7 @@ interfaces:
   mac-address: D8:3A:DD:9D:50:93
   ipv4:
     address:
-    - ip: 192.168.1.159
+    - ip: 192.168.1.159 # Open IP address in you CIDR
       prefix-length: 24
     dhcp: false
     enabled: true

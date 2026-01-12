@@ -1,4 +1,0 @@
-hostname: rancher.moonbaseio.com
-bootstrapPassword: "foobar"
-replicas: 1
-global.cattle.psp.enabled: "false"
