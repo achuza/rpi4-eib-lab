@@ -19,7 +19,7 @@ interfaces:
 - name: eth0
   type: ethernet
   state: up
-  mac-address: D8:3A:DD:9D:50:93
+  mac-address: ff:ff:ff:ff:ff:ff # Replace with connected interfaces MAC. 
   ipv4:
     address:
     - ip: 192.168.1.159 # Open IP address in you CIDR

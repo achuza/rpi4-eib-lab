@@ -14,7 +14,7 @@ gateway:
   dataVolumeStorageSize: 10Gi
 
   publicAddress:
-    host: ignition.moonbaseio.com
+    host: ignition.<your-domain>.com
     http: 80
     https: 443
 
@@ -24,4 +24,4 @@ service:
 ingress:
   enabled: true
   className: traefik
-  hostOverride: ignition.moonbaseio.com
+  hostOverride: ignition.<your-domain>.com

@@ -3,7 +3,7 @@ image:
   imageType: raw
   arch: aarch64
   baseImage: SL-Micro.aarch64-6.2-RaspberryPi-GM.raw
-  outputImageName: rancher-virtpi.iso
+  outputImageName: rpi4-build.iso
 operatingSystem:
   rawConfiguration:
     diskSize: 50G
