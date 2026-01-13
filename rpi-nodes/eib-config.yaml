@@ -13,7 +13,7 @@ operatingSystem:
 kubernetes:
   version: v1.33.6+k3s1 #v1.33.6+rke2r1
   network:
-    apiHost: k3s-api.moonbaseio.com # VIP used for KubeAPI calls.
+    apiHost: k3s-api.<your-domain>.com # VIP used for KubeAPI calls.
     apiVIP: 192.168.1.170
   nodes:
     - hostname: rpi-node1.suse.com
